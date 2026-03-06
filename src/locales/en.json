@@ -324,6 +324,13 @@
         "add_btn": "Add Provider",
         "table_view": "Table View",
         "card_view": "Card View",
+        "detail_view": "Detail View",
+        "collapse_all": "Collapse All",
+        "edit_inline": "Edit",
+        "save": "Save",
+        "cancel": "Cancel",
+        "update_success": "Updated successfully",
+        "update_failed": "Update failed: {{error}}",
         "search_placeholder": "Search provider name or key...",
         "filter_all": "All",
         "empty_title": "No Providers",
@@ -363,7 +370,15 @@
         "modelConfig": "Model Configuration",
         "tags": "Tags",
         "tagPlaceholder": "Type a tag and press Enter to add",
-        "openUrl": "Open in browser"
+        "openUrl": "Open in browser",
+        "detail": {
+            "created_at": "Created At",
+            "last_used": "Last Used",
+            "default_sonnet": "Default Sonnet Model",
+            "default_opus": "Default Opus Model",
+            "default_haiku": "Default Haiku Model",
+            "custom_params": "Custom Parameters"
+        }
     },
     "settings": {
         "title": "Settings",
